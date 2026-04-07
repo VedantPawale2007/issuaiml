@@ -2,7 +2,7 @@
 
 # === CONFIG ===
 PROJECT_DIR="$HOME/ai-camera"
-GITHUB_REPO="https://github.com/yourusername/your-repo.git"
+GITHUB_REPO="https://github.com/VedantPawale2007/issuaiml.git"
 
 # === Step 1: Remove old folder if exists ===
 if [ -d "$PROJECT_DIR" ]; then
@@ -16,7 +16,7 @@ git clone "$GITHUB_REPO" "$PROJECT_DIR"
 
 # === Step 3: Create virtual environment ===
 echo "[INFO] Creating Python virtual environment..."
-cd "$PROJECT_DIR"
+cd "$PROJECT_DIR/ai-camera"
 python3 -m venv venv
 source venv/bin/activate
 
@@ -26,4 +26,4 @@ pip install --upgrade pip
 pip install -r requirements.txt
 
 echo "[INFO] Setup complete! Run with:"
-echo "source $PROJECT_DIR/venv/bin/activate && python $PROJECT_DIR/ai_cam_manager.py"
+echo "source $PROJECT_DIR/ai-camera/venv/bin/activate && python $PROJECT_DIR/ai-camera/ai_cam_manager.py"
